@@ -1,23 +1,30 @@
 [
   {
     "title": "Normal / Hard 서열표 배정",
-    "date": "11/19",
+    "date": "11/26",
     "items": [
       {
-        "title": "TOGAKUSHI",
-        "detail": "개인차 S"
+        "title": "History of dj TAKA - single style collection -",
+        "detail": "지력 E"
+      },
+      {
+        "title": "月下散刄",
+        "detail": "지력 F"
       }
     ]
   },
   {
     "title": "신곡/신보면 추가",
-    "date": "11/01",
+    "date": "11/26",
     "items": [
       {
-        "title": "Vairocana"
+        "title": "Beyond Illusion"
       },
       {
-        "title": "露照陀仏"
+        "title": "Cosmic ERA"
+      },
+      {
+        "title": "WiTH"
       }
     ]
   }

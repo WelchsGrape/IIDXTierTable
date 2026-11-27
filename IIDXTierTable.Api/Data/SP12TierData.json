@@ -516,6 +516,18 @@
     "ExHardPoint": 2495.63
   },
   {
+    "Version": "34",
+    "Title": "Beyond Illusion",
+    "MatchTitle": "",
+    "Difficulty": "ANOTHER",
+    "NormalType": "",
+    "NormalTier": "",
+    "HardType": "",
+    "HardTier": "",
+    "RankTier": "",
+    "ExHardPoint": null
+  },
+  {
     "Version": "28",
     "Title": "BIGソムタム",
     "MatchTitle": "",
@@ -1066,6 +1078,18 @@
     "HardTier": "B",
     "RankTier": "",
     "ExHardPoint": 1833.54
+  },
+  {
+    "Version": "34",
+    "Title": "Cosmic ERA",
+    "MatchTitle": "",
+    "Difficulty": "ANOTHER",
+    "NormalType": "",
+    "NormalTier": "",
+    "HardType": "",
+    "HardTier": "",
+    "RankTier": "",
+    "ExHardPoint": null
   },
   {
     "Version": "28",
@@ -2512,10 +2536,10 @@
     "Title": "History of dj TAKA - single style collection -",
     "MatchTitle": "",
     "Difficulty": "ANOTHER",
-    "NormalType": "",
-    "NormalTier": "",
-    "HardType": "",
-    "HardTier": "",
+    "NormalType": "지력",
+    "NormalTier": "E",
+    "HardType": "지력",
+    "HardTier": "E",
     "RankTier": "",
     "ExHardPoint": null
   },
@@ -6096,6 +6120,18 @@
     "ExHardPoint": 1886.3
   },
   {
+    "Version": "34",
+    "Title": "WiTH",
+    "MatchTitle": "",
+    "Difficulty": "ANOTHER",
+    "NormalType": "",
+    "NormalTier": "",
+    "HardType": "",
+    "HardTier": "",
+    "RankTier": "",
+    "ExHardPoint": null
+  },
+  {
     "Version": "29",
     "Title": "WHA",
     "MatchTitle": "",
@@ -7516,10 +7552,10 @@
     "Title": "月下散刄",
     "MatchTitle": "",
     "Difficulty": "ANOTHER",
-    "NormalType": "",
-    "NormalTier": "",
-    "HardType": "",
-    "HardTier": "",
+    "NormalType": "지력",
+    "NormalTier": "F",
+    "HardType": "지력",
+    "HardTier": "F",
     "RankTier": "",
     "ExHardPoint": null
   },
