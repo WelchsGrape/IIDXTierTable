@@ -1,30 +1,24 @@
 [
   {
     "title": "Normal / Hard 서열표 배정",
-    "date": "12/10",
+    "date": "12/24",
     "items": [
       {
-        "title": "Citroforte",
-        "detail": "지력 D"
+        "title": "TEKNO KEISER",
+        "detail": "지력 A"
       },
       {
-        "title": "恋する☆宇宙戦争っ!! (恋する★ハードコアRemix)",
-        "detail": "지력 B+"
+        "title": "斎戒",
+        "detail": "지력 B / 개인차 B+"
       }
     ]
   },
   {
     "title": "신곡/신보면 추가",
-    "date": "11/26",
+    "date": "12/10",
     "items": [
       {
-        "title": "Beyond Illusion"
-      },
-      {
-        "title": "Cosmic ERA"
-      },
-      {
-        "title": "WiTH"
+        "title": "シュッパツシンコウ・シサカンコ"
       }
     ]
   }
